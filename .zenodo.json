@@ -1,0 +1,20 @@
+{
+  "upload_type": "software",
+  "title": "An Empirical Study of Adaptive Memory and Compute Allocation in Looped Transformers: KV Compression, Loop Count, and Mixed-Depth Execution: Minimal CPU Reproducibility Package",
+  "description": "CPU-only minimal reproducibility package for the exploratory technical report 'An Empirical Study of Adaptive Memory and Compute Allocation in Looped Transformers: KV Compression, Loop Count, and Mixed-Depth Execution'. Recomputes key 2x2 factorial interaction statistics, Core x Coda mixed-depth decompositions, 4-phase balanced block rotation curves, and verification figures from sanitized 2K dev-audit evaluation outputs (128 series, single seed). Code is licensed under Apache-2.0; bundled sanitized data under data/ is licensed under CC BY 4.0. Model training, GPU inference, raw corpora, model weights, and sealed select/Test splits are excluded.",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Scra1208"
+    }
+  ],
+  "license": "apache-2.0",
+  "keywords": [
+    "Looped Transformers",
+    "KV Cache Compression",
+    "Adaptive Computation",
+    "Mixed-Depth Execution",
+    "Reproducibility"
+  ],
+  "notes": "Research software package. Contact: scra.s1208@gmail.com. No affiliation or ORCID provided. Software code is licensed under Apache-2.0; bundled sanitized data under data/ is licensed under CC BY 4.0."
+}

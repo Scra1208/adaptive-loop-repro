@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software package, please cite it using the metadata below."
+title: "An Empirical Study of Adaptive Memory and Compute Allocation in Looped Transformers: KV Compression, Loop Count, and Mixed-Depth Execution: Minimal CPU Reproducibility Package"
+type: software
+version: "0.1.0"
+authors:
+  - name: "Scra1208"
+    email: "scra.s1208@gmail.com"
+abstract: "CPU-only minimal reproducibility package for recomputing key 2x2 factorial interaction, mixed-depth intervention decomposition, balanced 4-phase block rotation, and summary contrast figures from sanitized 2K dev-audit evaluation outputs."
+keywords:
+  - looped transformers
+  - kv cache compression
+  - adaptive computation
+  - mixed-depth execution
+  - reproducibility
+license: "Apache-2.0"

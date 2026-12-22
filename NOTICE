@@ -1,0 +1,7 @@
+Adaptive Memory and Compute Allocation in Recurrent Transformers — Minimal CPU Reproducibility Package
+Copyright 2026 Scra1208 (scra.s1208@gmail.com)
+
+Licensing Summary:
+- Software source code, tests, and packaging scripts: Apache License, Version 2.0 (see LICENSE).
+- Bundled sanitized per-series and aggregate evaluation data (data/), documentation, and accompanying Technical Report PDFs: Creative Commons Attribution 4.0 International (CC BY 4.0).
+  https://creativecommons.org/licenses/by/4.0/
